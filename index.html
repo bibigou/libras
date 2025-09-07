@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trabalho Prof. Silvia</title>
+  <style>
+    body {
+      background-color: whitesmoke;
+      margin: 0;
+      font-family: sans-serif;
+    }
+
+    .oi {
+      top: 0;
+      background-color: green;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      height: 120px;
+      z-index: 1000;
+    }
+
+    .oi h1 {
+      color: white;
+      margin: 0;
+      margin-top: 2rem;
+      font-size: 1.8rem;
+    }
+
+    .info {
+      background-color: green;
+      padding: 2rem;
+      margin: 2rem 10%;
+      margin-left: 20rem;
+      margin-right: 20rem;
+      height: 30rem; /* conteúdo longo para testar scroll */
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+    .h2oi{
+        color: white;
+        font-size: 20px;
+    }
+    .info2 {
+      background-color: green;
+      padding: 2rem;
+      margin: 2rem 10%;
+      margin-left: 20rem;
+      margin-right: 20rem;
+      height: 33rem; /* conteúdo longo para testar scroll */
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+    .infotxt {
+      color: white;
+      font-size: 1.5rem;
+    }
+    .infotxt1 {
+      color: white;
+      margin-top: 1rem;
+      font-size: 1.5rem;
+    }
+    .imginfo{
+        margin-top: 3rem;
+        margin-bottom: 3rem;
+        width: 30rem;
+        border-radius: 20px;
+    }
+    .imginfo1{
+        margin-top: 1rem;
+        margin-bottom: 0;
+        width: 30rem;
+        border-radius: 20px;
+    }
+    [vw] {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  z-index: 9999;
+}
+
+  </style>
+</head>
+<body>
+  <div class="oi">
+    <h1>Cursos Etec Darcy Pereira de Moraes</h1>
+    <h2 class="h2oi">Itapetininga - SP.</h2>
+  </div>
+
+  <div class="info">
+    <h1 class="infotxt">Informática para Internet</h1>
+    <img src="Dia-da-Informatica.png" alt="" class="imginfo">
+    <p class="infotxt">Ensino Médio integrado ao curso técnico de Informática.</p>
+  </div>
+  <div class="info2">
+    <h1 class="infotxt1">Desenvolvimento de Sistemas</h1>
+    <img src="ds.jpg" alt="" class="imginfo1">
+    <p class="infotxt">Foco em codificar e implementar sistemas computacionais,
+         solucionando problemas e automatizando processos em diversas áreas.</p>
+  </div>
+
+  <div class="oi">
+    <h1>Gabriel Jesus - 3 Info.</h1>
+  </div>
+
+  <!-- Adicione isso dentro do <body>, de preferência no final -->
+<div vw class="enabled">
+  <div vw-access-button class="active"></div>
+  <div vw-plugin-wrapper>
+    <div class="vw-plugin-top-wrapper"></div>
+  </div>
+</div>
+
+<!-- Script VLibras -->
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+  new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+
+</body>
+</html>
